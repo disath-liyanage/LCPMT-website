@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Figtree } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { siteConfig } from "@/lib/site-config";
+import Snowfall from "@/components/layout/Snowfall";
 
 const figtree = Figtree({
   subsets: ["latin"],
@@ -167,6 +168,7 @@ export default function RootLayout({
           }}
         />
 
+        <Snowfall />
         {children}
       </body>
     </html>
