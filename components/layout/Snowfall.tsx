@@ -16,6 +16,7 @@ interface Snowflake {
 }
 
 const SPRITE_SIZE = 32;
+const SNOW_COLOR = "rgba(47, 107, 74, 0.95)";
 
 function createFlakeSprite(withCrystal: boolean): HTMLCanvasElement {
   const sprite = document.createElement("canvas");
@@ -29,7 +30,7 @@ function createFlakeSprite(withCrystal: boolean): HTMLCanvasElement {
   if (withCrystal) {
     sctx.save();
     sctx.translate(half, half);
-    sctx.strokeStyle = "rgba(255, 255, 255, 0.95)";
+    sctx.strokeStyle = SNOW_COLOR;
     sctx.lineWidth = 1.6;
     sctx.lineCap = "round";
 
@@ -47,7 +48,7 @@ function createFlakeSprite(withCrystal: boolean): HTMLCanvasElement {
     }
     sctx.restore();
   } else {
-    sctx.fillStyle = "rgba(255, 255, 255, 0.95)";
+    sctx.fillStyle = SNOW_COLOR;
     sctx.beginPath();
     sctx.arc(half, half, half * 0.72, 0, Math.PI * 2);
     sctx.fill();
